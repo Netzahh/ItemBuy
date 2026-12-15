@@ -1,6 +1,3 @@
-Voici le nouveau README, simple et clair :
-Markdown# ItemBuy
-
 Petit programme Python qui vérifie si ton budget permet d'acheter un article.
 
 ## Utilisation
